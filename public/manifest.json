@@ -1,0 +1,16 @@
+{
+  "name": "Vishnu Dixit Portfolio",
+  "short_name": "VD Portfolio",
+  "description": "Portfolio of Vishnu Dixit - Generative AI Engineer",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0f",
+  "theme_color": "#6366f1",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
