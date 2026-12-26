@@ -343,7 +343,7 @@ export const education = [
     field: 'Computer Science and Engineering',
     location: 'Pune, India',
     period: 'Aug 2022 - May 2026',
-    cgpa: '8.7',
+    cgpa: '8.07',
     coursework: [
       'Data Structures & Algorithms',
       'Operating Systems',
