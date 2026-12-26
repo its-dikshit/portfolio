@@ -9,19 +9,18 @@ import {
 
 export const personalInfo = {
   name: 'Vishnu Dixit',
-  title: 'Generative AI Engineer',
-  email: 'v1shnud.cpp@gmail.com',
+  title: 'AI & Full-Stack Engineer',
+  email: 'vishnudixit7@gmail.com',
   phone: '+91-7452914181',
   location: 'Pune, India',
-  bio: `I'm a Generative AI Engineer passionate about building intelligent systems that solve real-world problems. Currently at Siemens, I architect multi-agent AI workflows and enterprise-grade RAG systems that drive automation and innovation.`,
-  longBio: `With expertise in LLMs, LangChain, and FastAPI, I specialize in developing AI solutions that transform how businesses operate. My work spans from building autonomous fault detection pipelines to creating conversational AI systems that handle thousands of queries daily.
-
-I believe in the power of AI to augment human capabilities, not replace them. Every system I build is designed with scalability, reliability, and real-world impact in mind.`,
+  bio: `I'm an AI & Full-Stack Engineer focused on building intelligent applications, reliable APIs and end-to-end product experiences. My work and projects explore multi-agent systems, RAG, computer vision, distributed systems and automation.`,
+  longBio: `I enjoy connecting modern frontend experiences with scalable backend services and AI workflows. My technical interests include LLM-powered agents, semantic retrieval, full-stack development, machine learning and systems engineering. I value clean code, practical solutions and continuous learning.`,
   resumeUrl: '/Resume_latest_.pdf',
   social: {
-    github: 'https://github.com/its-dikshit',
-    linkedin: 'https://linkedin.com/in/its-dikshit',
-    leetcode: 'https://leetcode.com/u/v1shnucpp/',
+    github: 'https://github.com/vishnudixit-everis',
+    linkedin: 'https://www.linkedin.com/in/v1shnudixit/',
+    leetcode: 'https://leetcode.com/u/v1shnudixit/',
+    takeuforward: 'https://takeuforward.org/profile/v1shnudixit',
   },
 }
 
@@ -29,7 +28,7 @@ export const skills = [
   {
     category: 'Programming Languages',
     icon: Code2,
-    items: ['Python', 'C/C++', 'Java', 'SQL', 'TypeScript'],
+    items: ['Python', 'TypeScript', 'JavaScript', 'Go', 'C/C++', 'Java', 'SQL'],
   },
   {
     category: 'Generative AI & Frameworks',
@@ -50,21 +49,24 @@ export const skills = [
     ],
   },
   {
-    category: 'Backend & APIs',
+    category: 'Full-Stack Development & APIs',
     icon: Server,
-    items: ['FastAPI', 'REST APIs', 'Microservices', 'WebSockets', 'API Integration'],
+    items: ['React', 'Next.js', 'Tailwind CSS', 'Node.js', 'Express', 'FastAPI', 'REST APIs', 'Microservices', 'WebSockets', 'API Integration'],
   },
   {
     category: 'Databases & Vector Stores',
     icon: Database,
-    items: ['FAISS', 'ChromaDB', 'Pinecone', 'PostgreSQL', 'MongoDB', 'MySQL', 'NoSQL'],
+    items: ['FAISS', 'ChromaDB', 'Pinecone', 'PostgreSQL', 'Redis', 'MongoDB', 'MySQL', 'NoSQL'],
   },
   {
     category: 'Tools & Platforms',
     icon: Wrench,
     items: [
       'Docker',
+      'Kubernetes',
       'Git',
+      'GitHub',
+      'Vercel',
       'n8n',
       'Botpress',
       'Groq',
@@ -77,7 +79,7 @@ export const skills = [
   {
     category: 'ML & Data Libraries',
     icon: LineChart,
-    items: ['Pandas', 'NumPy', 'Scikit-learn', 'TensorFlow', 'OpenCV'],
+    items: ['Pandas', 'NumPy', 'Scikit-learn', 'TensorFlow', 'PyTorch', 'OpenCV', 'MediaPipe'],
   },
 ]
 
@@ -177,134 +179,109 @@ export const experiences = [
 export const featuredProjects = [
   {
     title: 'AI-Powered Cybersecurity Threat Intelligence System',
-    description:
-      'A multi-agent GenAI system for real-time cyber threat analysis, vulnerability assessment, and automated Threat Intelligence Report generation.',
-    longDescription:
-      'Developed a comprehensive multi-agent GenAI system using CrewAI, LangChain, Groq Llama 3-70B, and EXA API for real-time cyber threat analysis, vulnerability assessment, and automated Threat Intelligence Report generation using FastAPI workflows. Integrated live cybersecurity intelligence pipelines for threat detection and incident response automation using LLM-powered reasoning agents. Optimized AI-driven security analysis workflows, reducing manual investigation efforts and improving mitigation recommendation efficiency.',
+    description: "Multi-agent GenAI application exploring threat analysis, vulnerability assessment, RAG knowledge retrieval and automated reporting.",
+    longDescription: "The repository documents a multi-agent architecture with CrewAI and LangChain, FastAPI services, a React dashboard, PostgreSQL and Redis. Its focus is cybersecurity intelligence, specialized reasoning agents and real-time reporting workflows.",
     image: '/projects/cyber-threat-intel.png',
-    technologies: ['Python', 'CrewAI', 'LangChain', 'FastAPI', 'Groq', 'EXA API', 'LLMs', 'RAG'],
+    technologies: ['Python', 'CrewAI', 'LangChain', 'FastAPI', 'React', 'PostgreSQL', 'Redis', 'RAG'],
     category: 'GenAI',
-    highlights: [
-      'Multi-agent architecture with specialized reasoning agents',
-      'Real-time threat detection and incident response',
-      'Automated vulnerability assessment and mitigation recommendations',
-      'Live cybersecurity intelligence pipeline integration',
-    ],
-    github: 'https://github.com/its-dikshit',
+    highlights: ["Specialized reasoning agents","RAG knowledge retrieval and analysis","Real-time dashboards and reporting","Full-stack API and frontend architecture"],
+    github: 'https://github.com/vishnudixit-everis/cyber-threat-intel',
     demo: null,
     featured: true,
   },
   {
     title: 'GenAI-Powered Virtual Shopping Assistant',
-    description:
-      'A GenAI-based virtual try-on assistant with realistic personalized product visualization and conversational recommendations.',
-    longDescription:
-      'Built a GenAI-based virtual try-on assistant using StyleGAN, OpenCV, and MediaPipe for realistic personalized product visualization, integrated with Transformer-based conversational recommendations using Hugging Face and FastAPI. Developed AI-driven recommendation workflows for personalized product discovery and interactive conversational shopping experiences. Implemented real-time body and facial feature detection pipelines to improve virtual fitting accuracy and immersive retail visualization.',
+    description: "AI-assisted shopping experience exploring virtual try-on, conversation, visual search and personalized recommendations.",
+    longDescription: "The repository documents virtual try-on, conversational styling, visual search and personalized recommendation workflows using computer vision and LLMs. Its architecture combines Python/FastAPI, Next.js, MediaPipe, OpenCV, CLIP and image generation models.",
     image: '/projects/virtual-shopping.png',
-    technologies: [
-      'Python',
-      'StyleGAN',
-      'OpenCV',
-      'MediaPipe',
-      'Hugging Face',
-      'FastAPI',
-      'Computer Vision',
-      'NLP',
-    ],
+    technologies: ['Python', 'FastAPI', 'Next.js', 'OpenCV', 'MediaPipe', 'CLIP', 'Stable Diffusion'],
     category: 'AI/ML',
-    highlights: [
-      'Virtual try-on with realistic product visualization',
-      'Transformer-based conversational recommendations',
-      'Real-time body and facial feature detection',
-      'Personalized product discovery workflows',
-    ],
-    github: 'https://github.com/its-dikshit',
+    highlights: ["Virtual try-on and body detection","Conversational shopping recommendations","Visual product search","Personalized product discovery"],
+    github: 'https://github.com/vishnudixit-everis/virtual-shopping-assistant',
     demo: null,
     featured: true,
   },
   {
     title: 'Intelligent Credit Risk Analysis',
-    description:
-      'Deep learning model for credit risk evaluation and prediction with advanced algorithms for enhanced accuracy.',
-    longDescription:
-      'Developed a deep learning model to evaluate and predict credit risk, leveraging advanced algorithms to enhance accuracy in credit scoring and improve risk management strategies.',
+    description: "Research exploration of uncertainty-aware Loss Given Default prediction with deep learning.",
+    longDescription: "The imported research code explores Deep Evidential Regression for Weibull-distributed targets, with experiment notebooks and DVC pointers. The original research documentation and attribution are preserved. Results have not been independently reproduced.",
     image: '/projects/credit-risk.png',
-    technologies: ['Python', 'TensorFlow', 'Deep Learning', 'Jupyter Notebook', 'Pandas', 'NumPy'],
+    technologies: ['Python', 'Deep Learning', 'Jupyter Notebook', 'DVC'],
     category: 'AI/ML',
-    highlights: [
-      'Advanced deep learning algorithms',
-      'Enhanced credit scoring accuracy',
-      'Risk management optimization',
-    ],
-    github: 'https://github.com/its-dikshit/intelligentCreditRiskAnalysis',
+    highlights: ["Uncertainty-aware prediction","Weibull target modelling","Experiment notebooks and DVC"],
+    github: 'https://github.com/vishnudixit-everis/intelligentCreditRiskAnalysis',
     demo: null,
     featured: true,
   },
   {
     title: 'Automated AI Stock Trading',
-    description:
-      'Intelligent trading system using ML algorithms for market analysis and automated trade execution.',
-    longDescription:
-      'Developed an intelligent trading system that leverages machine learning algorithms to analyze market data, identify patterns, and execute trades automatically in real time. Enhanced trading efficiency through automated decision-making.',
+    description: "Experimental machine-learning approach to market analysis and automated trading.",
+    longDescription: "An experimental repository exploring market data and machine-learning workflows for algorithmic trading; not a production trading recommendation.",
     image: '/projects/stock-trading.png',
-    technologies: ['Python', 'Machine Learning', 'Jupyter Notebook', 'Pandas', 'Financial APIs'],
+    technologies: ['Python', 'Machine Learning', 'Jupyter Notebook', 'Pandas'],
     category: 'AI/ML',
-    highlights: [
-      'Real-time market data analysis',
-      'Pattern recognition for trading signals',
-      'Automated trade execution',
-    ],
-    github: 'https://github.com/its-dikshit/automatedAIStockTrading',
+    highlights: ["Market data analysis","Machine-learning experiments","Automated trading concepts"],
+    github: 'https://github.com/vishnudixit-everis/automatedAIStockTrading',
     demo: null,
     featured: false,
   },
   {
     title: 'Swift Torrent Master',
-    description:
-      'Peer-to-peer torrent application written in Go for efficient, decentralized file sharing.',
-    longDescription:
-      'Torrent-Go is a peer-to-peer torrent application written in Go, designed for efficient, decentralized file sharing. It uses the BitTorrent protocol to split large files into smaller chunks for distributed downloading.',
+    description: "Go-based peer-to-peer file-sharing exploration using the BitTorrent protocol.",
+    longDescription: "The imported project documents peer discovery, tracker communication, piece-based downloads and distributed file storage. The original implementation and attribution are preserved.",
     image: '/projects/torrent-go.png',
     technologies: ['Go', 'BitTorrent Protocol', 'P2P Networking', 'Distributed Systems'],
     category: 'Systems',
-    highlights: [
-      'BitTorrent protocol implementation',
-      'Efficient chunk-based distribution',
-      'P2P networking architecture',
-    ],
-    github: 'https://github.com/its-dikshit/swiftTorrentMaster',
+    highlights: ["Peer discovery and trackers","Piece-based downloads","Distributed networking architecture"],
+    github: 'https://github.com/vishnudixit-everis/swiftTorrentMaster',
     demo: null,
     featured: false,
   },
   {
     title: 'Secure Chat Master',
-    description:
-      'Secure Python-based messaging platform with end-to-end encryption for confidential communications.',
-    longDescription:
-      'SuperSecurityChatApplication is a secure, Python-based messaging platform built with privacy and data protection in mind. It uses end-to-end encryption to ensure all messages remain confidential and protected.',
+    description: "Python and Raspberry Pi client/server messaging project exploring privacy and peer-to-peer communication.",
+    longDescription: "The repository documents authentication, user lookup, TCP connection setup and encryption concepts for Raspberry Pi communication terminals. It is a demonstration project, not an audited secure messaging system.",
     image: '/projects/secure-chat.png',
-    technologies: ['Python', 'Cryptography', 'End-to-End Encryption', 'Networking'],
+    technologies: ['Python', 'Raspberry Pi', 'Networking', 'Cryptography'],
     category: 'Systems',
-    highlights: [
-      'End-to-end encryption',
-      'Privacy-focused design',
-      'Secure message transmission',
-    ],
-    github: 'https://github.com/its-dikshit/secureChatMaster',
+    highlights: ["Authentication and user lookup","Peer-to-peer TCP messaging","Privacy and encryption concepts"],
+    github: 'https://github.com/vishnudixit-everis/secureChatMaster',
     demo: null,
     featured: false,
   },
   {
     title: 'Cold Mailing Bot',
-    description:
-      'Automated cold mailing solution for efficient outreach and communication.',
-    longDescription:
-      'An automated cold mailing bot designed to streamline outreach campaigns with intelligent email composition and scheduling.',
+    description: "Email workflow automation project.",
+    longDescription: "An experimental Python project exploring automated email outreach workflows.",
     image: '/projects/cold-mailing.png',
     technologies: ['Python', 'Automation', 'Email APIs'],
     category: 'Automation',
-    highlights: ['Automated outreach', 'Intelligent scheduling', 'Campaign management'],
-    github: 'https://github.com/its-dikshit/coldMailingBot',
+    highlights: ["Email workflow automation","Campaign management concepts"],
+    github: 'https://github.com/vishnudixit-everis/coldMailingBot',
+    demo: null,
+    featured: false,
+  },
+  {
+    title: 'Developer Portfolio',
+    description: 'Responsive developer portfolio with project filtering, animations and metadata.',
+    longDescription: 'A modern Next.js portfolio with a responsive component architecture, TypeScript, Tailwind CSS and Framer Motion.',
+    image: '/projects/portfolio.png',
+    technologies: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Framer Motion'],
+    category: 'Full-Stack',
+    highlights: ['Responsive frontend', 'Project filtering', 'SEO metadata'],
+    github: 'https://github.com/vishnudixit-everis/portfolio',
+    demo: 'https://potfoliovishnu.vercel.app/',
+    featured: false,
+  },
+  {
+    title: 'CRUD Operations with EJS',
+    description: 'Server-rendered create, read, update and delete workflows with Node.js and EJS.',
+    longDescription: 'A web development project exploring server-side rendering with EJS templates, Express-style routes and data models.',
+    image: '/projects/crud-ejs.png',
+    technologies: ['Node.js', 'Express', 'EJS'],
+    category: 'Full-Stack',
+    highlights: ['Server-side rendering', 'CRUD workflows', 'Data models and templates'],
+    github: 'https://github.com/vishnudixit-everis/CRUD-Operations-with-EJS-and-Server-side-Rendering',
     demo: null,
     featured: false,
   },
@@ -370,6 +347,7 @@ export const projectCategories = [
   { id: 'all', label: 'All Projects' },
   { id: 'GenAI', label: 'Generative AI' },
   { id: 'AI/ML', label: 'AI/ML' },
+  { id: 'Full-Stack', label: 'Full-Stack' },
   { id: 'Systems', label: 'Systems' },
   { id: 'Automation', label: 'Automation' },
 ]
