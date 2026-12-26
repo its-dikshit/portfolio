@@ -1,7 +1,7 @@
 import { MetadataRoute } from 'next'
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://vishnudixit.dev'
+  const baseUrl = 'https://potfoliovishnu.vercel.app'
 
   return [
     {
