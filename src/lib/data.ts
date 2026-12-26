@@ -10,7 +10,7 @@ import {
 export const personalInfo = {
   name: 'Vishnu Dixit',
   title: 'AI & Full-Stack Engineer',
-  email: 'vishnudixit7@gmail.com',
+  email: 'vishnudixi7@gmail.com',
   phone: '+91-7452914181',
   location: 'Pune, India',
   bio: `I'm an AI & Full-Stack Engineer focused on building intelligent applications, reliable APIs and end-to-end product experiences. My work and projects explore multi-agent systems, RAG, computer vision, distributed systems and automation.`,
@@ -85,13 +85,27 @@ export const skills = [
 
 export const experiences = [
   {
+    company: 'Everis (Prosp)',
+    role: 'Full-Stack Developer / Technical Support',
+    location: 'India',
+    period: 'Jul 2026 - Present',
+    type: 'Full-time',
+    description: 'Building SaaS product features, AI-powered automation and API integrations while troubleshooting customer-facing technical issues.',
+    achievements: [
+      { title: 'Production AI Support Agent', description: 'Developed and deployed an AI-powered support agent to automate customer query resolution in real time.', impact: 'Real-time support' },
+      { title: 'Full-Stack SaaS Engineering', description: 'Contribute to frontend enhancements and REST API workflows using Next.js and TypeScript; investigate technical issues with Supabase, Vercel and Sentry.', impact: 'Product engineering' },
+      { title: 'Analytics and Integrations', description: 'Configured and validated funnel tracking through PostHog, Meta Conversions API and Google Ads; validate Stripe and HubSpot integrations and troubleshoot billing and migration issues.', impact: 'Integration reliability' },
+    ],
+    technologies: ['Next.js', 'TypeScript', 'AI Agents', 'REST APIs', 'Supabase', 'Sentry', 'PostHog', 'Stripe', 'HubSpot'],
+  },
+  {
     company: 'Siemens',
     role: 'Generative AI Engineer',
     location: 'Pune, India',
-    period: 'Jan 2026 - Present',
+    period: 'Jan 2026 - Jun 2026',
     type: 'Full-time',
     description:
-      'Leading development of intelligent multi-agent AI systems for smart building automation and enterprise security solutions.',
+      'Developed intelligent multi-agent AI systems for smart building automation and enterprise security solutions.',
     achievements: [
       {
         title: 'Multi-Agent GenAI Workflows',
