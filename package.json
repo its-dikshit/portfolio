@@ -1,7 +1,7 @@
 {
   "name": "vishnu-dixit-portfolio",
   "version": "1.0.0",
-  "description": "Professional portfolio website for Vishnu Dixit - Generative AI Engineer",
+  "description": "Professional portfolio website for Vishnu Dixit - AI & Full-Stack Engineer",
   "private": true,
   "scripts": {
     "dev": "next dev",
