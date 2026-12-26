@@ -8,6 +8,8 @@ import {
   MapPin,
   Github,
   Linkedin,
+  Code2,
+  BookOpen,
   Send,
   FileDown,
 } from 'lucide-react'
@@ -47,21 +49,20 @@ export function ContactSection() {
   const socialLinks = [
     { icon: Github, href: personalInfo.social.github, label: 'GitHub' },
     { icon: Linkedin, href: personalInfo.social.linkedin, label: 'LinkedIn' },
+    { icon: Code2, href: personalInfo.social.leetcode, label: 'LeetCode' },
+    { icon: BookOpen, href: personalInfo.social.takeuforward, label: 'TakeUForward' },
   ]
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
     setIsSubmitting(true)
 
-    // Simulate form submission
-    await new Promise((resolve) => setTimeout(resolve, 1000))
-
-    // Open mailto link as fallback
-    const mailtoLink = `mailto:${personalInfo.email}?subject=Portfolio Contact from ${formState.name}&body=${encodeURIComponent(formState.message)}`
-    window.open(mailtoLink, '_blank')
+    const subject = encodeURIComponent(`Portfolio contact from ${formState.name}`)
+    const body = encodeURIComponent(`${formState.message}\n\nReply to: ${formState.email}`)
+    const mailtoLink = `mailto:${personalInfo.email}?subject=${subject}&body=${body}`
+    window.location.href = mailtoLink
 
     setIsSubmitting(false)
-    setFormState({ name: '', email: '', message: '' })
   }
 
   return (

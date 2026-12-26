@@ -20,13 +20,13 @@ const jetbrains = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://vishnudixit.dev'),
+  metadataBase: new URL('https://potfoliovishnu.vercel.app'),
   title: {
-    default: 'Vishnu Dixit | Generative AI Engineer',
+    default: 'Vishnu Dixit | AI & Full-Stack Engineer',
     template: '%s | Vishnu Dixit',
   },
   description:
-    'Generative AI Engineer specializing in LLMs, RAG systems, Multi-Agent workflows, and AI automation. Building intelligent solutions at Siemens. IIIT Pune graduate with expertise in LangChain, FastAPI, and enterprise AI systems.',
+    'AI & Full-Stack Engineer building LLM-powered agents, intelligent applications, reliable APIs and automation. Explore my projects, technical skills and coding profiles.',
   keywords: [
     'Vishnu Dixit',
     'Generative AI Engineer',
@@ -38,11 +38,13 @@ export const metadata: Metadata = {
     'AI Automation',
     'Machine Learning Engineer',
     'Python Developer',
-    'Siemens',
+    'Full-Stack Engineer',
+    'React',
+    'Next.js',
     'IIIT Pune',
     'AI Engineer India',
   ],
-  authors: [{ name: 'Vishnu Dixit', url: 'https://vishnudixit.dev' }],
+  authors: [{ name: 'Vishnu Dixit', url: 'https://potfoliovishnu.vercel.app' }],
   creator: 'Vishnu Dixit',
   publisher: 'Vishnu Dixit',
   robots: {
@@ -59,30 +61,20 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://vishnudixit.dev',
+    url: 'https://potfoliovishnu.vercel.app',
     siteName: 'Vishnu Dixit Portfolio',
-    title: 'Vishnu Dixit | Generative AI Engineer',
+    title: 'Vishnu Dixit | AI & Full-Stack Engineer',
     description:
-      'Generative AI Engineer specializing in LLMs, RAG systems, and Multi-Agent workflows. Building intelligent solutions at Siemens.',
-    images: [
-      {
-        url: '/og-image.png',
-        width: 1200,
-        height: 630,
-        alt: 'Vishnu Dixit - Generative AI Engineer',
-      },
-    ],
+      'AI & Full-Stack Engineer focused on LLM-powered agents, RAG, modern web applications and automation.',
   },
   twitter: {
-    card: 'summary_large_image',
-    title: 'Vishnu Dixit | Generative AI Engineer',
+    card: 'summary',
+    title: 'Vishnu Dixit | AI & Full-Stack Engineer',
     description:
-      'Generative AI Engineer specializing in LLMs, RAG systems, and Multi-Agent workflows.',
-    images: ['/og-image.png'],
-    creator: '@vishnudixit',
+      'AI & Full-Stack Engineer focused on Generative AI, full-stack applications and automation.',
   },
   alternates: {
-    canonical: 'https://vishnudixit.dev',
+    canonical: 'https://potfoliovishnu.vercel.app',
   },
 }
 

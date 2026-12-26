@@ -9,6 +9,7 @@ import {
   FileDown,
   ChevronDown,
   Code2,
+  BookOpen,
 } from 'lucide-react'
 import { personalInfo } from '@/lib/data'
 
@@ -40,6 +41,7 @@ export function HeroSection() {
     { icon: Github, href: personalInfo.social.github, label: 'GitHub' },
     { icon: Linkedin, href: personalInfo.social.linkedin, label: 'LinkedIn' },
     { icon: Code2, href: personalInfo.social.leetcode, label: 'LeetCode' },
+    { icon: BookOpen, href: personalInfo.social.takeuforward, label: 'TakeUForward' },
     { icon: Mail, href: `mailto:${personalInfo.email}`, label: 'Email' },
   ]
 
@@ -84,7 +86,7 @@ export function HeroSection() {
               {personalInfo.title}
             </h2>
             <p className="text-primary-400 mt-2 font-mono text-sm">
-              @ Siemens • Building AI that makes a difference
+              Generative AI • Full-stack engineering • Automation
             </p>
           </motion.div>
 
@@ -93,9 +95,8 @@ export function HeroSection() {
             variants={itemVariants}
             className="text-gray-400 text-lg md:text-xl max-w-2xl mx-auto mb-12 leading-relaxed"
           >
-            I build intelligent multi-agent systems, enterprise RAG pipelines,
-            and AI automation that drives real business impact. Passionate about
-            pushing the boundaries of what&apos;s possible with LLMs.
+            Building LLM-powered agents, intelligent products, scalable APIs and
+            automation — from modern interfaces to reliable backend systems.
           </motion.p>
 
           {/* CTA Buttons */}
@@ -127,7 +128,7 @@ export function HeroSection() {
           {/* Social Links */}
           <motion.div
             variants={itemVariants}
-            className="flex items-center justify-center gap-4"
+            className="flex flex-wrap items-center justify-center gap-4"
           >
             {socialLinks.map(({ icon: Icon, href, label }) => (
               <motion.a

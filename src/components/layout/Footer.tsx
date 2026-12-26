@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Github, Linkedin, Mail, ExternalLink } from 'lucide-react'
+import { Github, Linkedin, Mail, ExternalLink, BookOpen, Code2 } from 'lucide-react'
 import { personalInfo, navItems } from '@/lib/data'
 
 export function Footer() {
@@ -10,6 +10,8 @@ export function Footer() {
   const socialLinks = [
     { icon: Github, href: personalInfo.social.github, label: 'GitHub' },
     { icon: Linkedin, href: personalInfo.social.linkedin, label: 'LinkedIn' },
+    { icon: Code2, href: personalInfo.social.leetcode, label: 'LeetCode' },
+    { icon: BookOpen, href: personalInfo.social.takeuforward, label: 'TakeUForward' },
     { icon: Mail, href: `mailto:${personalInfo.email}`, label: 'Email' },
   ]
 
@@ -27,8 +29,7 @@ export function Footer() {
               Vishnu Dixit
             </motion.a>
             <p className="text-gray-400 text-sm leading-relaxed max-w-xs">
-              Generative AI Engineer building intelligent systems that transform
-              how businesses operate.
+              AI & Full-Stack Engineer building intelligent applications, scalable APIs and automation.
             </p>
           </div>
 
@@ -56,7 +57,7 @@ export function Footer() {
               <p>{personalInfo.email}</p>
               <p>{personalInfo.location}</p>
             </div>
-            <div className="flex items-center gap-4 pt-2">
+            <div className="flex flex-wrap items-center gap-3 pt-2">
               {socialLinks.map(({ icon: Icon, href, label }) => (
                 <motion.a
                   key={label}

@@ -3,4 +3,4 @@ User-agent: *
 Allow: /
 
 # Sitemap location
-Sitemap: https://vishnudixit.dev/sitemap.xml
+Sitemap: https://potfoliovishnu.vercel.app/sitemap.xml

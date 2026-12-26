@@ -102,6 +102,7 @@ export function ProjectsSection() {
                       <div className="text-6xl opacity-20">
                         {project.category === 'GenAI' && '🤖'}
                         {project.category === 'AI/ML' && '🧠'}
+                        {project.category === 'Full-Stack' && '💻'}
                         {project.category === 'Systems' && '⚡'}
                         {project.category === 'Automation' && '🔧'}
                       </div>
@@ -213,7 +214,7 @@ export function ProjectsSection() {
             transition={{ delay: 0.6 }}
           >
             <a
-              href="https://github.com/its-dikshit"
+              href="https://github.com/vishnudixit-everis?tab=repositories"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-secondary inline-flex"
